@@ -1,4 +1,12 @@
 import random
+class Card:
+    def __init__(self, suit, rank):
+        self.suit = suit
+        self.rank = rank
+
+    def __str__(self):
+        return f"{self.rank["rank"]} of {self.suit}"
+
 class Deck:
     def __init__(self):
         self.cards = []
@@ -23,14 +31,15 @@ class Deck:
                 self.cards.append([suit, rank])
 
     def shuffle(self):
-        random.shuffle(self.cards)
+        if len(self.cards) > 1:
+            random.shuffle(self.cards)
 
     def deal(self, number):
         card_dealt = []
         for n in range(number):
-            card_dealt.append(self.cards.pop())
-            # card = cards.pop(number)
+             if len(self.cards) > 0:
+                card_dealt.append(self.cards.pop())
         return card_dealt
-deck = Deck()
-deck1 = Deck()
-print(deck.cards )
+
+card1 = Card("heart",{"rank": "K", "value" : 10})
+print(card1)

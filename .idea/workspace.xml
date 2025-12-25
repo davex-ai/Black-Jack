@@ -72,11 +72,28 @@
       <option name="project" value="LOCAL" />
       <updated>1766682593934</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="protyping">
+      <option name="closed" value="true" />
+      <created>1766683297686</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1766683297686</updated>
+    </task>
+    <task id="LOCAL-00003" summary="protyping">
+      <option name="closed" value="true" />
+      <created>1766683302986</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1766683302986</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="..." />
-    <option name="LAST_COMMIT_MESSAGE" value="..." />
+    <MESSAGE value="protyping" />
+    <option name="LAST_COMMIT_MESSAGE" value="protyping" />
   </component>
 </project>
