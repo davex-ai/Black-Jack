@@ -1,5 +1,8 @@
 import random
 
+from Card import Card
+
+
 class Deck:
     def __init__(self):
         self.cards = []
@@ -21,7 +24,7 @@ class Deck:
             ]
         for suit in suits:
             for rank in ranks:
-                self.cards.append([suit, rank])
+                self.cards.append(Card(suit, rank))
 
     def shuffle(self):
         if len(self.cards) > 1:

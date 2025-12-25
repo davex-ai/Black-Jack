@@ -88,12 +88,38 @@
       <option name="project" value="LOCAL" />
       <updated>1766683302986</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="testing card">
+      <option name="closed" value="true" />
+      <created>1766684474246</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1766684474246</updated>
+    </task>
+    <task id="LOCAL-00005" summary="breaking down code">
+      <option name="closed" value="true" />
+      <created>1766684696088</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1766684696088</updated>
+    </task>
+    <task id="LOCAL-00006" summary="breaking down code">
+      <option name="closed" value="true" />
+      <created>1766684699939</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1766684699939</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="..." />
     <MESSAGE value="protyping" />
-    <option name="LAST_COMMIT_MESSAGE" value="protyping" />
+    <MESSAGE value="testing card" />
+    <MESSAGE value="breaking down code" />
+    <option name="LAST_COMMIT_MESSAGE" value="breaking down code" />
   </component>
 </project>
