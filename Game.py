@@ -40,7 +40,30 @@ class Game:
                 choice = input("Hit or Stand").lower()
                 print()
                 while choice not in ["h", "s", "hit", "stand"]:
-                    choice = input("Invalid Input\n Choices include: h, s, hit, stand\n Pick a choice  ")
+                    choice = input("Invalid Input\n Choices include: h, s, hit, stand\n Pick a choice ").lower()
+                    if choice in ['h', 'hit']:
+                        player_hand.add_card(deck.deal(1))
+                        player_hand.display()
+
+            if self.check_winner(player_hand, dealer_hand):
+                continue
+
+            player_hand_value = player_hand.get_value()
+            dealer_hand_value = dealer_hand.get_value()
+
+            while dealer_hand_value < 17:
+                dealer_hand.add_card(deck.deal(1))
+                dealer_hand_value = dealer_hand.get_value()
+
+            dealer_hand.display(show_dealer_cards=True)
+
+            if self.check_winner(player_hand, dealer_hand):
+                continue
+
+            print("Your Hand: " + player_hand_value + ", Dealer's Hand " + dealer_hand_value)
+            self.check_winner(player_hand, dealer_hand,game_over=True)
+        print("\n Thanks for Playing")
+
 
     def check_winner(self, player_hand, dealer_hand, game_over = False):
         if not game_over:
