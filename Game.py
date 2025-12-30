@@ -38,7 +38,7 @@ class Game:
 
             choice = ""
             while player_hand.get_value() < 21 and choice not in ["s", "stand"]:
-                choice = input("Hit or Stand").lower()
+                choice = input("Hit or Stand: ").lower()
                 print()
                 while choice not in ["h", "s", "hit", "stand"]:
                     choice = input("Invalid Input\n  Choices include: h, s, hit, stand\n Pick a choice ").lower()
@@ -84,15 +84,16 @@ class Game:
             elif dealer_hand.is_blackjack():
                   print("Dealer has a Black Jack. Dealer Wins 😭😭!!")
                   return True
-            else:
-                if player_hand.get_value() > dealer_hand.get_value():
-                    print("You Win🎉🎉")
-                elif dealer_hand.get_value() == player_hand.get_value():
-                    print("Its a Tie 🪢")
-                else:
-                    print("Dealer Wins 😭😭!!")
-                return True
             return False
+
+        else:
+            if player_hand.get_value() > dealer_hand.get_value():
+                print("You Win🎉🎉")
+            elif dealer_hand.get_value() == player_hand.get_value():
+                print("Its a Tie 🪢")
+            else:
+                print("Dealer Wins 😭😭!!")
+            return True
 
 g = Game()
 g.play()
