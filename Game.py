@@ -7,7 +7,7 @@ class Game:
         game_number = 0
         games_to_play = 0
 
-        while not games_to_play <= 0:
+        while games_to_play <= 0:
             try:
                 games_to_play = int(input("How many games do you want to play? "))
             except:
@@ -25,6 +25,7 @@ class Game:
             for n in range(2):
                 player_hand.add_card(deck.deal(1))
                 dealer_hand.add_card(deck.deal(1))
+
             print()
             print("*" * 30)
             print(f"Game {game_number} of {games_to_play}")
@@ -40,8 +41,9 @@ class Game:
                 choice = input("Hit or Stand").lower()
                 print()
                 while choice not in ["h", "s", "hit", "stand"]:
-                    choice = input("Invalid Input\n Choices include: h, s, hit, stand\n Pick a choice ").lower()
-                    if choice in ['h', 'hit']:
+                    choice = input("Invalid Input\n  Choices include: h, s, hit, stand\n Pick a choice ").lower()
+                    print()
+                if choice in ['h', 'hit']:
                         player_hand.add_card(deck.deal(1))
                         player_hand.display()
 
@@ -60,34 +62,37 @@ class Game:
             if self.check_winner(player_hand, dealer_hand):
                 continue
 
-            print("Your Hand: " + player_hand_value + ", Dealer's Hand " + dealer_hand_value)
-            self.check_winner(player_hand, dealer_hand,game_over=True)
+            print("Results: " + "Your Hand: " + player_hand_value + ", Dealer's Hand " + dealer_hand_value)
+            self.check_winner(player_hand, dealer_hand, True)
         print("\n Thanks for Playing")
 
 
     def check_winner(self, player_hand, dealer_hand, game_over = False):
         if not game_over:
-            if player_hand.get_value() == 21:
+            if player_hand.get_value() > 21:
                 print("You're busted. Dealer Wins 😭😭!!")
                 return True
-            elif dealer_hand.get_value() == 21:
+            elif dealer_hand.get_value() > 21:
                 print("Dealer busted. You Wins 😎😎!!")
                 return True
-            elif dealer_hand.is_blackjack() and player_hand.is_blackjack:
+            elif dealer_hand.is_blackjack() and player_hand.is_blackjack():
                   print("Its a Tie 🎉🎉!!")
                   return True
-            elif player_hand.is_blackjack:
+            elif player_hand.is_blackjack():
                   print("You have a Black Jack. You Win 🎉🎉!!")
                   return True
-            elif dealer_hand.is_blackjack:
+            elif dealer_hand.is_blackjack():
                   print("Dealer has a Black Jack. Dealer Wins 😭😭!!")
                   return True
             else:
-                if player_hand.get_value > dealer_hand.get_value:
+                if player_hand.get_value() > dealer_hand.get_value():
                     print("You Win🎉🎉")
-                elif dealer_hand.get_value == player_hand.get_value:
+                elif dealer_hand.get_value() == player_hand.get_value():
                     print("Its a Tie 🪢")
                 else:
                     print("Dealer Wins 😭😭!!")
                 return True
             return False
+
+g = Game()
+g.play()
