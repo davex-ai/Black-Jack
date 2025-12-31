@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b3468e18-2aa9-4793-a62a-7af343d74f39" name="Changes" comment="" />
+    <list default="true" id="b3468e18-2aa9-4793-a62a-7af343d74f39" name="Changes" comment="Fixing bugs #1...." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,9 +20,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="37K3hmuvNuz1RkTi3RjJoQzZYAd" />
   <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
@@ -36,7 +36,8 @@
     "Python.Test.executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/DELL/PycharmProjects/Black Jack"
   },
   "keyToStringList": {
     "GitStage.ChangesTree.GroupingKeys": [
@@ -171,7 +172,23 @@
       <option name="project" value="LOCAL" />
       <updated>1766709483685</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="Fixing bugs #1....">
+      <option name="closed" value="true" />
+      <created>1767077398768</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1767077398768</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Fixing bugs #1....">
+      <option name="closed" value="true" />
+      <created>1767077534406</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1767077534406</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -183,6 +200,7 @@
     <MESSAGE value="....." />
     <MESSAGE value="Testing..." />
     <MESSAGE value="Finishing Touches...." />
-    <option name="LAST_COMMIT_MESSAGE" value="Finishing Touches...." />
+    <MESSAGE value="Fixing bugs #1...." />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixing bugs #1...." />
   </component>
 </project>
