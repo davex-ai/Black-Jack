@@ -62,7 +62,7 @@ class Game:
             if self.check_winner(player_hand, dealer_hand):
                 continue
 
-            print("Results: " + "Your Hand: " + player_hand_value + ", Dealer's Hand " + dealer_hand_value)
+            print(f"Results: Your Hand: {player_hand_value}, Dealer's Hand: {dealer_hand_value}")
             self.check_winner(player_hand, dealer_hand, True)
         print("\n Thanks for Playing")
 
